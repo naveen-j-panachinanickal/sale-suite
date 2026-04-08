@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capability for the retail desktop application","local":true,"windows":["main"],"permissions":["core:default","sql:default","sql:allow-execute","dialog:default","fs:default","opener:default"]}}
